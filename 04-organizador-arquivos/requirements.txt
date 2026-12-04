@@ -1,0 +1,2 @@
+# Este projeto usa SÓ a biblioteca padrão do Python (os, shutil, pathlib,
+# argparse, csv, re, unicodedata). Não é preciso instalar nada.

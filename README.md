@@ -11,7 +11,7 @@ Cada projeto fica em sua própria pasta, com código comentado, README explicand
 | 1 | [Relatório mensal em Excel](01-relatorio-mensal-excel/) | Administrativo | ✅ Concluído |
 | 2 | [Envio de e-mails em massa](02-envio-emails-massa/) | Administrativo | ✅ Concluído |
 | 3 | [Extração de dados de PDFs](03-extracao-dados-pdf/) | Administrativo | ✅ Concluído |
-| 4 | Organizador de arquivos | Administrativo | 🔜 Em breve |
+| 4 | [Organizador de arquivos](04-organizador-arquivos/) | Administrativo | ✅ Concluído |
 | 5 | Geração de documentos (Word/PDF) | Administrativo | 🔜 Em breve |
 | 6 | Controle de estoque com alerta | Logística | 🔜 Em breve |
 | 7 | Rastreamento de encomendas | Logística | 🔜 Em breve |
@@ -21,7 +21,7 @@ Cada projeto fica em sua própria pasta, com código comentado, README explicand
 
 ## 🛠️ Tecnologias
 
-Python 3, pandas, openpyxl, smtplib, python-dotenv, fpdf2, pdfplumber e outras bibliotecas que serão adicionadas a cada projeto.
+Python 3, pandas, openpyxl, smtplib, python-dotenv, fpdf2, pdfplumber, pathlib/shutil e outras bibliotecas que serão adicionadas a cada projeto.
 
 ## ▶️ Como rodar um projeto
 

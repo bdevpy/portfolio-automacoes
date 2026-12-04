@@ -1,0 +1,10 @@
+# Pasta bagunçada gerada pelo gerar_dados.py (recriada a cada execução)
+bagunca/
+
+# Logs gerados a cada execução
+logs/
+
+# Ambiente virtual e caches do Python
+.venv/
+__pycache__/
+*.pyc
