@@ -17,11 +17,11 @@ Cada projeto fica em sua própria pasta, com código comentado, README explicand
 | 7 | [Rastreamento de encomendas](07-rastreamento-encomendas/) | Logística | ✅ Concluído |
 | 8 | [Rotas e fretes](08-rotas-fretes/) | Logística | ✅ Concluído |
 | 9 | [Conferência de NF-e em XML](09-conferencia-nfe-xml/) | Logística | ✅ Concluído |
-| 10 | Dashboard logístico | Logística | 🔜 Em breve |
+| 10 | [Dashboard logístico](10-dashboard-logistico/) | Logística | ✅ Concluído |
 
 ## 🛠️ Tecnologias
 
-Python 3, pandas, openpyxl, smtplib, python-dotenv, fpdf2, pdfplumber, pathlib/shutil, python-docx, reportlab, sqlite3, requests, matplotlib, OR-Tools, xml.etree e outras bibliotecas que serão adicionadas a cada projeto.
+Python 3, pandas, openpyxl, smtplib, python-dotenv, fpdf2, pdfplumber, pathlib/shutil, python-docx, reportlab, sqlite3, requests, matplotlib, OR-Tools, xml.etree e plotly.
 
 ## ▶️ Como rodar um projeto
 

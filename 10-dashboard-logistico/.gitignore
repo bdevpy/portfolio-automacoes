@@ -1,0 +1,7 @@
+# Dashboard gerado a cada execução; recrie quando quiser
+saida/
+
+# Ambiente virtual e caches do Python
+.venv/
+__pycache__/
+*.pyc
