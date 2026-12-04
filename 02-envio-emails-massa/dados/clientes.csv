@@ -1,0 +1,11 @@
+nome,empresa,email,numero_fatura,descricao,valor,vencimento,anexo
+Ana Ribeiro,Padaria Pão Dourado,ana.ribeiro@example.com,FAT-2026-001,Licença de software,"3.159,39",29/11/2026,fatura_001.pdf
+Bruno Carvalho,Oficina Carvalho Motors,bruno.carvalho@example.com,FAT-2026-002,Manutenção mensal,"1.364,26",03/12/2026,fatura_002.pdf
+Carla Mendes,Clínica Sorriso Feliz,carla.mendes@example.com,FAT-2026-003,Manutenção mensal,"3.328,98",16/12/2026,fatura_003.pdf
+Diego Fernandes,Mercadinho Bom Preço,diego.fernandes.example.com,FAT-2026-004,Manutenção mensal,"2.936,74",30/11/2026,fatura_004.pdf
+Elisa Moura,Studio Elisa Fitness,elisa.moura@example.com,FAT-2026-005,Manutenção mensal,"676,31",06/12/2026,fatura_005.pdf
+Fábio Nogueira,Transportes Rota Certa,fabio.nogueira@example.com,FAT-2026-006,Suporte técnico,"2.803,67",19/12/2026,fatura_006.pdf
+Gabriela Lopes,Pet Shop Amigo Fiel,gabriela.lopes@example.com,FAT-2026-007,Licença de software,"1.253,00",17/12/2026,fatura_007.pdf
+Henrique Duarte,Construtora Base Forte,henrique.duarte@example.com,FAT-2026-008,Consultoria,"3.932,91",29/11/2026,fatura_inexistente.pdf
+Isabela Rocha,Floricultura Jardim Vivo,isabela.rocha@example.com,FAT-2026-009,Licença de software,"3.426,53",09/12/2026,fatura_009.pdf
+João Pacheco,Gráfica Impressão Rápida,joao.pacheco@example.com,FAT-2026-010,Manutenção mensal,"957,43",09/12/2026,fatura_010.pdf

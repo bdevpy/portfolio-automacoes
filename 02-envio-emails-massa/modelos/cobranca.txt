@@ -1,0 +1,16 @@
+Assunto: Fatura $numero_fatura - vencimento em $vencimento
+Olá, $nome!
+
+Esperamos que esteja tudo bem com você e com a equipe da $empresa.
+
+Segue em anexo a fatura $numero_fatura, referente a: $descricao.
+
+  • Valor: R$$ $valor
+  • Vencimento: $vencimento
+
+Se o pagamento já foi feito, por favor desconsidere esta mensagem.
+Qualquer dúvida, é só responder este e-mail.
+
+Atenciosamente,
+Equipe Financeira
+Empresa Fictícia de Serviços Ltda.

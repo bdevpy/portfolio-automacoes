@@ -1,0 +1,11 @@
+# Configuracoes com senha: NUNCA vao para o GitHub
+.env
+
+# Saidas geradas a cada execucao
+previas/
+relatorios/
+
+# Ambiente virtual e caches do Python
+.venv/
+__pycache__/
+*.pyc

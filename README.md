@@ -9,7 +9,7 @@ Cada projeto fica em sua própria pasta, com código comentado, README explicand
 | # | Projeto | Área | Status |
 |---|---|---|---|
 | 1 | [Relatório mensal em Excel](01-relatorio-mensal-excel/) | Administrativo | ✅ Concluído |
-| 2 | Envio de e-mails em massa | Administrativo | 🔜 Em breve |
+| 2 | [Envio de e-mails em massa](02-envio-emails-massa/) | Administrativo | ✅ Concluído |
 | 3 | Extração de dados de PDFs | Administrativo | 🔜 Em breve |
 | 4 | Organizador de arquivos | Administrativo | 🔜 Em breve |
 | 5 | Geração de documentos (Word/PDF) | Administrativo | 🔜 Em breve |
@@ -21,7 +21,7 @@ Cada projeto fica em sua própria pasta, com código comentado, README explicand
 
 ## 🛠️ Tecnologias
 
-Python 3, pandas, openpyxl e outras bibliotecas que serão adicionadas a cada projeto.
+Python 3, pandas, openpyxl, smtplib, python-dotenv, fpdf2 e outras bibliotecas que serão adicionadas a cada projeto.
 
 ## ▶️ Como rodar um projeto
 
