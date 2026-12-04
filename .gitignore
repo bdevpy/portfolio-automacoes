@@ -1,0 +1,12 @@
+# Ambiente virtual e caches do Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Arquivos temporários do Excel/Word
+~$*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

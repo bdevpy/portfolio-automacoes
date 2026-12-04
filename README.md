@@ -1,1 +1,39 @@
-# portfolio-automacoes
+# 🤖 Portfólio de Automações em Python
+
+Coleção de **10 automações em Python** para tarefas reais de **administração** e **logística**: relatórios, e-mails, PDFs, arquivos, documentos, estoque, entregas, fretes e notas fiscais.
+
+Cada projeto fica em sua própria pasta, com código comentado, README explicando o problema que resolve, instruções para rodar e **dados 100% fictícios**.
+
+## 📋 Projetos
+
+| # | Projeto | Área | Status |
+|---|---|---|---|
+| 1 | [Relatório mensal em Excel](01-relatorio-mensal-excel/) | Administrativo | ✅ Concluído |
+| 2 | Envio de e-mails em massa | Administrativo | 🔜 Em breve |
+| 3 | Extração de dados de PDFs | Administrativo | 🔜 Em breve |
+| 4 | Organizador de arquivos | Administrativo | 🔜 Em breve |
+| 5 | Geração de documentos (Word/PDF) | Administrativo | 🔜 Em breve |
+| 6 | Controle de estoque com alerta | Logística | 🔜 Em breve |
+| 7 | Rastreamento de encomendas | Logística | 🔜 Em breve |
+| 8 | Rotas e fretes | Logística | 🔜 Em breve |
+| 9 | Conferência de NF-e em XML | Logística | 🔜 Em breve |
+| 10 | Dashboard logístico | Logística | 🔜 Em breve |
+
+## 🛠️ Tecnologias
+
+Python 3, pandas, openpyxl e outras bibliotecas que serão adicionadas a cada projeto.
+
+## ▶️ Como rodar um projeto
+
+Entre na pasta do projeto e siga o README dela. Em geral:
+
+```bash
+cd 01-relatorio-mensal-excel
+pip install -r requirements.txt
+python gerar_dados.py
+python relatorio_mensal.py
+```
+
+## ✅ Padrão de qualidade
+
+Todo projeto passa pelo [checklist de conclusão](CHECKLIST-MODELO.md) antes de ser marcado como concluído.
