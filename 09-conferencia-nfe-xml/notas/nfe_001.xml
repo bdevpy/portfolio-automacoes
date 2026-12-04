@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261179542205000159550010000045121776718394" versao="4.00">
+      <ide>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>4512</nNF>
+        <dhEmi>2026-11-10T09:30:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>79542205000159</CNPJ>
+        <xNome>Papelaria Vila Aurora Ltda</xNome>
+      </emit>
+      <dest>
+        <CNPJ>99000111000120</CNPJ>
+        <xNome>Distribuidora Vila Aurora Ltda</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>PAP-001</cProd>
+          <xProd>Papel sulfite A4 (resma 500 fl)</xProd>
+          <uCom>UN</uCom>
+          <qCom>40.0000</qCom>
+          <vUnCom>27.9000</vUnCom>
+          <vProd>1116.00</vProd>
+        </prod>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>PAP-014</cProd>
+          <xProd>Caneta esferográfica azul (cx 50)</xProd>
+          <uCom>CX</uCom>
+          <qCom>6.0000</qCom>
+          <vUnCom>38.5000</vUnCom>
+          <vProd>231.00</vProd>
+        </prod>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>PAP-022</cProd>
+          <xProd>Pasta suspensa kraft</xProd>
+          <uCom>UN</uCom>
+          <qCom>100.0000</qCom>
+          <vUnCom>2.3500</vUnCom>
+          <vProd>235.00</vProd>
+        </prod>
+      </det>
+      <total>
+        <ICMSTot>
+          <vProd>1582.00</vProd>
+          <vFrete>0.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>1582.00</vNF>
+        </ICMSTot>
+      </total>
+      <compra>
+        <xPed>PC-2026-0101</xPed>
+      </compra>
+    </infNFe>
+  </NFe>
+</nfeProc>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261133614364000110550010000066101011076390" versao="4.00">
+      <ide>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>6610</nNF>
+        <dhEmi>2026-11-16T09:30:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>33614364000110</CNPJ>
+        <xNome>Brilho Certo Limpeza Ltda</xNome>
+      </emit>
+      <dest>
+        <CNPJ>99000111000120</CNPJ>
+        <xNome>Distribuidora Vila Aurora Ltda</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>LIM-401</cProd>
+          <xProd>Detergente neutro 5 L</xProd>
+          <uCom>GL</uCom>
+          <qCom>20.0000</qCom>
+          <vUnCom>24.9000</vUnCom>
+          <vProd>498.00</vProd>
+        </prod>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>LIM-405</cProd>
+          <xProd>Pano multiuso (pct 50)</xProd>
+          <uCom>PCT</uCom>
+          <qCom>12.0000</qCom>
+          <vUnCom>41.0000</vUnCom>
+          <vProd>492.00</vProd>
+        </prod>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>LIM-419</cProd>
+          <xProd>Saco de lixo 100 L (pct 100)</xProd>
+          <uCom>PCT</uCom>
+          <qCom>60.0000</qCom>
+          <vUnCom>58.7000</vUnCom>
+          <vProd>3522.00</vProd>
+        </prod>
+      </det>
+      <total>
+        <ICMSTot>
+          <vProd>4512.00</vProd>
+          <vFrete>0.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>4512.00</vNF>
+        </ICMSTot>
+      </total>
+      <compra>
+        <xPed>PC-2026-0105</xPed>
+      </compra>
+    </infNFe>
+  </NFe>
+</nfeProc>

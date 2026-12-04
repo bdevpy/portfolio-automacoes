@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261179542205000159550010000009181178755722" versao="4.00">
+      <ide>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>918</nNF>
+        <dhEmi>2026-11-18T09:30:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>79542205000159</CNPJ>
+        <xNome>Papelaria Vila Aurora Ltda</xNome>
+      </emit>
+      <dest>
+        <CNPJ>99000111000120</CNPJ>
+        <xNome>Distribuidora Vila Aurora Ltda</xNome>
+      </dest>

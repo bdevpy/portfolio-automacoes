@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261162762230000145550010000013071272533387" versao="4.00">
+      <ide>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>1307</nNF>
+        <dhEmi>2026-11-12T09:30:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>62762230000145</CNPJ>
+        <xNome>Boa Carga Equipamentos Ltda</xNome>
+      </emit>
+      <dest>
+        <CNPJ>99000111000120</CNPJ>
+        <xNome>Distribuidora Vila Aurora Ltda</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>EQP-201</cProd>
+          <xProd>Paleteira manual 2.500 kg</xProd>
+          <uCom>UN</uCom>
+          <qCom>2.0000</qCom>
+          <vUnCom>2050.0000</vUnCom>
+          <vProd>4100.00</vProd>
+        </prod>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>EQP-215</cProd>
+          <xProd>Carrinho plataforma 300 kg</xProd>
+          <uCom>UN</uCom>
+          <qCom>4.0000</qCom>
+          <vUnCom>459.9000</vUnCom>
+          <vProd>1839.60</vProd>
+        </prod>
+      </det>
+      <total>
+        <ICMSTot>
+          <vProd>5939.60</vProd>
+          <vFrete>0.00</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>5939.60</vNF>
+        </ICMSTot>
+      </total>
+      <compra>
+        <xPed>PC-2026-0103</xPed>
+      </compra>
+    </infNFe>
+  </NFe>
+</nfeProc>

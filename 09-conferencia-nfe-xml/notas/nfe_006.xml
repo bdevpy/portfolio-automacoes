@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261150306067000127550010000007311112076636" versao="4.00">
+      <ide>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>731</nNF>
+        <dhEmi>2026-11-17T09:30:00-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>50306067000127</CNPJ>
+        <xNome>Etiquetas Rápidas do Sul Ltda</xNome>
+      </emit>
+      <dest>
+        <CNPJ>99000111000120</CNPJ>
+        <xNome>Distribuidora Vila Aurora Ltda</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>ETQ-501</cProd>
+          <xProd>Etiqueta térmica 100x150 (rolo)</xProd>
+          <uCom>RL</uCom>
+          <qCom>80.0000</qCom>
+          <vUnCom>21.9000</vUnCom>
+          <vProd>1752.00</vProd>
+        </prod>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>ETQ-509</cProd>
+          <xProd>Ribbon de cera 110 mm x 74 m</xProd>
+          <uCom>UN</uCom>
+          <qCom>20.0000</qCom>
+          <vUnCom>18.6000</vUnCom>
+          <vProd>372.00</vProd>
+        </prod>
+      </det>
+      <total>
+        <ICMSTot>
+          <vProd>2124.00</vProd>
+          <vFrete>42.50</vFrete>
+          <vDesc>0.00</vDesc>
+          <vNF>2166.50</vNF>
+        </ICMSTot>
+      </total>
+      <compra>
+        <xPed>PC-2026-0106</xPed>
+      </compra>
+    </infNFe>
+  </NFe>
+</nfeProc>
