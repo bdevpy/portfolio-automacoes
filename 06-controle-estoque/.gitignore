@@ -1,0 +1,13 @@
+# Banco de dados gerado pelo gerar_dados.py (recriado a qualquer momento)
+dados/estoque.db
+
+# Prévias e cópias dos e-mails de alerta (geradas a cada execução)
+alertas/
+
+# Configurações com senha: NUNCA vão para o GitHub
+.env
+
+# Ambiente virtual e caches do Python
+.venv/
+__pycache__/
+*.pyc

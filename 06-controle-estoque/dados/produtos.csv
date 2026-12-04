@@ -1,0 +1,16 @@
+﻿sku,nome,categoria,fornecedor,quantidade,estoque_minimo,custo_unitario
+CX-001,Caixa de papelão P,Embalagens,Embalagens Horizonte,320,200,1.8
+CX-002,Caixa de papelão M,Embalagens,Embalagens Horizonte,140,150,2.6
+CX-003,Caixa de papelão G,Embalagens,Embalagens Horizonte,95,80,3.9
+FT-010,Fita adesiva 48mm,Embalagens,Adesivos Cometa,60,100,4.5
+PL-020,Plástico bolha (rolo 50m),Embalagens,Embalagens Horizonte,12,10,38.0
+ET-030,Etiqueta térmica 100x150,Expedição,Etiquetas Polar,0,20,29.9
+PA-040,Palete de madeira PBR,Armazenagem,Madeireira Serra Azul,45,30,55.0
+FS-050,Filme stretch 500mm,Embalagens,Adesivos Cometa,8,15,42.0
+LV-060,Luva de proteção (par),EPI,Segura Mais EPI,75,50,7.2
+CP-061,Capacete de segurança,EPI,Segura Mais EPI,18,10,32.0
+CL-062,Colete refletivo,EPI,Segura Mais EPI,6,12,19.5
+LT-070,Leitor de código de barras,Equipamentos,TecnoScan Distribuidora,5,3,389.0
+BT-071,Bateria para leitor,Equipamentos,TecnoScan Distribuidora,2,4,89.9
+CR-080,Carrinho plataforma,Equipamentos,Rodas Fortes Ltda,7,4,420.0
+SC-090,Saco plástico 40x60,Embalagens,Embalagens Horizonte,900,500,0.35
