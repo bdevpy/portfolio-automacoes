@@ -1,0 +1,14 @@
+# Arquivos gerados pelo gerar_dados.py (as datas mudam a cada dia; recrie quando quiser)
+dados/encomendas.xlsx
+dados/api_simulada.json
+
+# Arquivo temporário que o Excel cria enquanto a planilha está aberta
+~$*.xlsx
+
+# Configurações com chave de acesso: NUNCA vão para o GitHub
+.env
+
+# Ambiente virtual e caches do Python
+.venv/
+__pycache__/
+*.pyc
