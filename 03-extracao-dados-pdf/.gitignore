@@ -1,0 +1,7 @@
+# Saidas geradas a cada execucao
+saida/
+
+# Ambiente virtual e caches do Python
+.venv/
+__pycache__/
+*.pyc
