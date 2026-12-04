@@ -1,0 +1,7 @@
+# Documentos e resumos gerados a cada execução (recriados ao rodar o script)
+saida/
+
+# Ambiente virtual e caches do Python
+.venv/
+__pycache__/
+*.pyc

@@ -1,0 +1,13 @@
+# DECLARAÇÃO DE PRESTAÇÃO DE SERVIÇOS Nº $numero
+
+Declaramos, para os devidos fins, que $cliente, CNPJ $cnpj, com sede em $endereco, $cidade, é cliente da Empresa Fictícia de Serviços Ltda. desde $data_inicio, contratando os serviços de $servico.
+
+Declaramos ainda que o cliente se encontra em dia com suas obrigações, com valor mensal de $valor.
+
+Esta declaração foi emitida a pedido de $responsavel e é válida por 90 (noventa) dias.
+
+São Paulo, $data_hoje.
+
+_______________________________________
+Empresa Fictícia de Serviços Ltda.
+Departamento Administrativo

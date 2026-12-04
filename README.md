@@ -12,7 +12,7 @@ Cada projeto fica em sua própria pasta, com código comentado, README explicand
 | 2 | [Envio de e-mails em massa](02-envio-emails-massa/) | Administrativo | ✅ Concluído |
 | 3 | [Extração de dados de PDFs](03-extracao-dados-pdf/) | Administrativo | ✅ Concluído |
 | 4 | [Organizador de arquivos](04-organizador-arquivos/) | Administrativo | ✅ Concluído |
-| 5 | Geração de documentos (Word/PDF) | Administrativo | 🔜 Em breve |
+| 5 | [Geração de documentos (Word/PDF)](05-geracao-documentos/) | Administrativo | ✅ Concluído |
 | 6 | Controle de estoque com alerta | Logística | 🔜 Em breve |
 | 7 | Rastreamento de encomendas | Logística | 🔜 Em breve |
 | 8 | Rotas e fretes | Logística | 🔜 Em breve |
@@ -21,7 +21,7 @@ Cada projeto fica em sua própria pasta, com código comentado, README explicand
 
 ## 🛠️ Tecnologias
 
-Python 3, pandas, openpyxl, smtplib, python-dotenv, fpdf2, pdfplumber, pathlib/shutil e outras bibliotecas que serão adicionadas a cada projeto.
+Python 3, pandas, openpyxl, smtplib, python-dotenv, fpdf2, pdfplumber, pathlib/shutil, python-docx, reportlab e outras bibliotecas que serão adicionadas a cada projeto.
 
 ## ▶️ Como rodar um projeto
 

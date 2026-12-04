@@ -1,0 +1,31 @@
+# CONTRATO DE PRESTAÇÃO DE SERVIÇOS Nº $numero
+
+De um lado, Empresa Fictícia de Serviços Ltda., CNPJ 00.000.000/0001-00, com sede em São Paulo/SP, doravante chamada CONTRATADA; e de outro lado, $cliente, CNPJ $cnpj, com sede em $endereco, $cidade, neste ato representada por $responsavel, doravante chamada CONTRATANTE, têm entre si justo e contratado o seguinte:
+
+## Cláusula 1 – Objeto
+
+A CONTRATADA prestará à CONTRATANTE os serviços de $servico.
+
+## Cláusula 2 – Prazo
+
+O contrato terá início em $data_inicio e duração de $meses meses, podendo ser renovado por acordo entre as partes.
+
+## Cláusula 3 – Valor e pagamento
+
+Pelos serviços, a CONTRATANTE pagará o valor mensal de $valor, até o dia 10 de cada mês, mediante boleto bancário.
+
+## Cláusula 4 – Rescisão
+
+Qualquer das partes poderá encerrar este contrato com aviso prévio de 30 (trinta) dias, por escrito.
+
+## Cláusula 5 – Foro
+
+Fica eleito o foro da comarca de São Paulo/SP para resolver qualquer dúvida sobre este contrato.
+
+São Paulo, $data_hoje.
+
+_______________________________________
+Empresa Fictícia de Serviços Ltda. (CONTRATADA)
+
+_______________________________________
+$responsavel, por $cliente (CONTRATANTE)

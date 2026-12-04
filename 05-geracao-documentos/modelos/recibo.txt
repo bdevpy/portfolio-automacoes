@@ -1,0 +1,13 @@
+# RECIBO Nº $numero
+
+Valor: $valor
+
+Recebemos de $cliente, CNPJ $cnpj, com sede em $endereco, $cidade, a importância de $valor, referente a $servico.
+
+Para maior clareza, firmamos o presente recibo, dando plena e total quitação do valor acima.
+
+São Paulo, $data_hoje.
+
+_______________________________________
+Empresa Fictícia de Serviços Ltda.
+CNPJ 00.000.000/0001-00
