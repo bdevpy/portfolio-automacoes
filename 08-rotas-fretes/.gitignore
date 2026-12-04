@@ -1,0 +1,13 @@
+# Resultados gerados a cada execução (planilha e mapa); recrie quando quiser
+saida/
+
+# Arquivo temporário que o Excel cria enquanto a planilha está aberta
+~$*.xlsx
+
+# Configurações locais (endereço/chave de API): NUNCA vão para o GitHub
+.env
+
+# Ambiente virtual e caches do Python
+.venv/
+__pycache__/
+*.pyc
